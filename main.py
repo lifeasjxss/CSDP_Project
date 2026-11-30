@@ -1,7 +1,7 @@
 import choice_leader
 import score_leader
 import quiz
-import scoring
+import scoring_final
 
 choices_details = choice_loader.load_choices("data/choices.txt")
 questions, scores = score_loader.load_questions_and_scores("data/questions.txt")
