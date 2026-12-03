@@ -51,6 +51,6 @@ def load_questions_and_scores(file_path):
     for choice_name in scores:
         if len(scores[choice_name]) != len(questions):
             print("Problem: " + choice_name + " has " + str(len(scores[choice_name]))
-                  + " scores but there are " + str(len(questions)) + " questions.")
+                + " scores but there are " + str(len(questions)) + " questions.")
 
     return questions, scores
