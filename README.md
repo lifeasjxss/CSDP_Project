@@ -24,4 +24,4 @@ python persona_edit_test.py runs the persona test and the edit test
 Saved output is in the outputs folder
 
 Output files
-output/scoring_output.png, persona_edit_output.png, main_run.png, and quiz_bad_answers.png
+output/scoring_output.png, output/persona_edit_output.png, output/main_run.png, and output/quiz_bad_answers.png
