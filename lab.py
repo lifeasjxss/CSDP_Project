@@ -8,7 +8,7 @@ def say_hello() -> None:
 
 
 root = tk.Tk()  # the main window
-root.title("My First Window")
+root.title("Group 1: Majors recommendation engine")
 tk.Label(root, text="What's your name?").pack(pady=5)
 name_entry = tk.Entry(root)  # a box the user types in
 name_entry.pack(pady=5)
