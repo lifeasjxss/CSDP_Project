@@ -8,6 +8,7 @@ def run_quiz(questions):
         while True:
             raw_input = input(f"Question {index} of {total} - {question} (1-5): ").strip()
 
+
             
             if not raw_input:
               print("Blank answers are not allowed. Please enter a whole number from 1 to 5.")
