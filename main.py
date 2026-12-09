@@ -7,7 +7,7 @@ import os
 import tkinter as tk
 from tkinter import messagebox
 from assessment import load_assessment
-from quiz import run_quiz
+from quiz_screen import open_quiz
 
 CHOICES_FILE = "data/choices.txt" # str
 QUESTIONS_FILE = "data/questions.txt" # str
@@ -30,7 +30,7 @@ def load_data():
 pass
 def take_quiz_clicked() -> None:
 # TODO
-    run_quiz(load_data().questions)
+    open_quiz(root, load_data())
     pass
 
 
@@ -39,7 +39,6 @@ def take_quiz_clicked() -> None:
 root = tk.Tk()
 root.title("Recommendation Engine")
 tk.Label(root, text="Recommendation Engine", font=("Arial", 16)).pack(pady=10)
-#tk.Message(root, text="Welcome to the Recommendation Engine! Please take the quiz to get your recommendations.", width=400).pack(pady=10)
 text = tk.Text(root, width=100, height=10, fg="black", bg="white")
 text.insert("1.0","Welcome to the Recommendation Engine! Please take the quiz to get your recommendations." )
 text.pack()
