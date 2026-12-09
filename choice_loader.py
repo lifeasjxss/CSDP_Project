@@ -1,4 +1,3 @@
-# STAND IN for a teammate's Role 1 file. Replace it with the real choice_loader.py when it is ready.
 import sys
 
 
