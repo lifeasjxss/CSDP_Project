@@ -1,3 +1,5 @@
+from email.mime import text
+
 import choice_loader
 import score_loader
 import quiz
@@ -7,7 +9,7 @@ import os
 import tkinter as tk
 from tkinter import messagebox
 from assessment import load_assessment
-from quiz_screen import open_quiz
+from quiz import run_quiz
 
 CHOICES_FILE = "data/choices.txt" # str
 QUESTIONS_FILE = "data/questions.txt" # str
@@ -28,9 +30,17 @@ def load_data():
         messagebox.showerror("Error", str(e))
         return None
 pass
+
+
+# Click event handler for the "Take Quiz" button
 def take_quiz_clicked() -> None:
+    text = tk.Text(root, width=100, height=10, fg="black", bg="white")
+    text.insert("1.0", load_data().questions[0].text)
+    text.pack()
+    tk.Label(root, text="1 = Strongly disagree 5 = Strongly agree").pack()
+
 # TODO
-    open_quiz(root, load_data())
+    run_quiz(load_data().questions)
     pass
 
 
@@ -39,9 +49,7 @@ def take_quiz_clicked() -> None:
 root = tk.Tk()
 root.title("Recommendation Engine")
 tk.Label(root, text="Recommendation Engine", font=("Arial", 16)).pack(pady=10)
-text = tk.Text(root, width=100, height=10, fg="black", bg="white")
-text.insert("1.0","Welcome to the Recommendation Engine! Please take the quiz to get your recommendations." )
-text.pack()
+
 status_label = tk.Label(root, text="")
 status_label.pack(pady=5)
 tk.Button(root, text="Take Quiz", width=20, command=take_quiz_clicked).pack(pady=5)
